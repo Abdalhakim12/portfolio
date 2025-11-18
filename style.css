@@ -1,0 +1,864 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: rgba(135, 206, 235, 0.2);
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 0px;
+}
+.container {
+  margin: auto;
+  overflow: hidden;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  width: 1530px;
+  gap: 260px;
+  margin: auto;
+  position: fixed;
+  z-index: 3;
+  background-color: #4070f4;
+}
+.burger-menu__checkbox {
+  display: none;
+}
+.burger-menu__checkbox {
+  display: none;
+}
+header h1 {
+  color: white;
+}
+header h1:hover {
+  color: #4e5d88;
+  cursor: pointer;
+}
+ul {
+  display: flex;
+  list-style: none;
+  font-size: 17px;
+  font-weight: bolder;
+  gap: 40px;
+  font-family: "Ubuntu", sans-serif;
+  color: white;
+}
+ul a {
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  list-style: none;
+}
+a,
+a:visited,
+a:hover,
+a:active {
+  color: inherit; /* يخلي اللون زي لون النص العادي */
+  text-decoration: none; /* يشيل الخط */
+}
+
+ul a:hover {
+  transform: translateY(-56px);
+}
+ul li {
+  transition: 0.4s ease-in-out;
+}
+ul li:hover {
+  transform: translateY(-5px);
+}
+
+.media-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.media-icons img {
+  width: 32px;
+  aspect-ratio: 1/1;
+  transition: 0.3s ease-in-out;
+}
+.media-icons img:hover {
+  transform: translateY(-10px);
+}
+.section1 {
+  font-family: "Ubuntu", sans-serif;
+  max-width: 1550px;
+  margin: auto;
+  padding-bottom: 350px;
+  background-image: url(background.png);
+  background-size: cover;
+}
+
+.section1-p {
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  padding-top: 200px;
+  color: #0e2431;
+  margin-left: 75px;
+}
+.section1-p .text-one {
+  font-size: 25px;
+  padding-bottom: 15px;
+}
+.section1-p .text-two {
+  font-size: 75px;
+  font-weight: 600;
+  padding-bottom: 15px;
+}
+.section1-p .text-third {
+  font-size: 40px;
+  color: #4070f4;
+  padding-bottom: 15px;
+}
+.section1-p .text-fourth {
+  font-size: 23px;
+  padding-bottom: 15px;
+}
+.section1 button {
+  font-size: 25px;
+  border: none;
+  color: white;
+  width: 130px;
+  background-color: #4070f4;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 8px;
+  transition: 0.1s ease-in-out;
+}
+.section1 button:hover {
+  background-color: white;
+  color: #4070f4;
+  border: 1px #4070f4 solid;
+}
+
+/* section2 */
+.section2 {
+  font-family: "Ubuntu", sans-serif;
+  background-color: white;
+  padding-bottom: 50px;
+}
+.section2-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  margin: auto;
+}
+.section2 img {
+  width: 400px;
+  height: 400px;
+  margin: auto;
+  margin-top: 170px;
+  border-radius: 15px;
+}
+.section2-p {
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 100px;
+}
+.text-one {
+  font-size: 30px;
+  color: #0e2431;
+  font-weight: bold;
+  padding-bottom: 30px;
+}
+.text-one {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.section2 .text-one::before {
+  content: "";
+  position: absolute;
+  left: 11%;
+  top: 50%;
+  transform: translateX(-50%);
+  height: 3.5px;
+  background-color: #3f7afe; /* الأزرق */
+  border-radius: 3px;
+}
+
+.section2 .text-one::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  top: 60%;
+  transform: translateX(-50%);
+  height: 3.5px;
+  background-color: #3f7afe; /* الأزرق */
+  border-radius: 3px;
+}
+/* الخط الطويل */
+.text-one::before {
+  width: 140px; /* الطول */
+  bottom: -8px; /* المسافة من النص */
+}
+
+/* الخط القصير */
+.text-one::after {
+  width: 80px; /* الطول */
+  bottom: -14px; /* المسافة من النص */
+}
+
+.text-two {
+  font-size: 30px;
+  font-weight: normal;
+  padding-bottom: 15px;
+}
+.text-third {
+  font-size: 20px;
+  color: #0e2431;
+  padding-bottom: 15px;
+}
+.text-fourth {
+  font-size: 23px;
+  padding-bottom: 15px;
+}
+.section2 button {
+  font-size: 25px;
+  border: none;
+  color: white;
+  width: 190px;
+  background-color: #4070f4;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  transition: 0.1s ease-in-out;
+}
+.section2 button:hover {
+  background-color: white;
+  color: #4070f4;
+  border: 1px #4070f4 solid;
+}
+.section3-container {
+  margin: auto;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 100px;
+  padding-bottom: 70px;
+}
+.section3 h3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 120px;
+  padding-bottom: 70px;
+}
+.section3-container .text-one {
+  font-size: 30px;
+  font-weight: 500;
+  font-family: "Ubuntu", sans-serif;
+}
+.section3-container .text-two {
+  font-size: 15px;
+  font-weight: 400;
+  color: #0e2431;
+  line-height: 1.5;
+  font-family: "Ubuntu", sans-serif;
+}
+.section3-container .text-third {
+  display: flex;
+  gap: 30px;
+}
+
+.section3-container .Experience {
+  font-size: 25px;
+  font-weight: 400;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  margin-top: 27px;
+}
+.section3-container .ten {
+  font-size: 75px;
+  font-weight: 400;
+  color: #0e2431;
+  line-height: 1.5;
+  font-family: "Ubuntu", sans-serif;
+}
+.language {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  color: #4070f4;
+  row-gap: 50px;
+  font-family: "Ubuntu", sans-serif;
+}
+.perstage {
+  font-size: 65px;
+}
+.lang {
+  font-size: 20px;
+  padding-bottom: 25px;
+}
+
+/* Custom Scroll Bar CSS */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 30px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #6e93f7;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4070f4;
+}
+.services {
+  background-color: white;
+}
+.services .title span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 120px;
+  padding-bottom: 70px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* My Services CSS */
+.services .boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: auto;
+  max-width: 1350px;
+  gap: 20px;
+  padding-bottom: 50px;
+}
+.services .boxes .box {
+  margin: 20px 0;
+  width: 350px;
+  height: 180px;
+  text-align: center;
+  border-radius: 12px;
+  padding: 30px 10px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
+  cursor: default;
+  transition: all 0.4s ease;
+  margin: auto;
+}
+.services .boxes .box:hover {
+  background: #4070f4;
+  color: #fff;
+}
+.services .boxes .box .icon {
+  height: 50px;
+  width: 50px;
+  background: #4070f4;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  font-size: 18px;
+  color: #fff;
+  margin: 0 auto 10px auto;
+  transition: all 0.4s ease;
+}
+.boxes .box:hover .icon {
+  background-color: #fff;
+  color: #4070f4;
+}
+.services .boxes .box:hover .topic,
+.services .boxes .box:hover p {
+  color: #0e2431;
+  transition: all 0.4s ease;
+  font-family: "Ubuntu", sans-serif;
+}
+.services .boxes .box:hover .topic,
+.services .boxes .box:hover p {
+  color: #fff;
+}
+.topic {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "Ubuntu", sans-serif;
+  padding-bottom: 20px;
+}
+.section5 {
+  max-width: 1000px;
+  margin: auto;
+}
+.section5 h3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 30px;
+  padding-bottom: 10px;
+  font-size: 40px;
+}
+.section5 h4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.section5 p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0e2431;
+  font-family: "Ubuntu", sans-serif;
+  padding-top: 20px;
+  font-size: 16px;
+  text-align: center;
+}
+.section5 button {
+  font-size: 22px;
+  border: none;
+  color: white;
+  width: 170px;
+  background-color: #4070f4;
+  border-radius: 6px;
+  transition: 0.1s ease-in-out;
+  display: flex;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  justify-content: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 25px;
+  padding-left: 25px;
+  font-weight: bold;
+}
+.section5 button:hover {
+  background-color: white;
+  color: #4070f4;
+  border: 1px #4070f4 solid;
+}
+footer {
+  background-color: #4070f4;
+  color: white;
+  justify-content: center;
+  display: flex;
+  font-size: 20px;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  font-family: "Ubuntu", sans-serif;
+}
+@media (max-width: 425px) {
+  .burger-menu {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 0.5rem;
+    margin-right: 50px;
+  }
+  header h1 {
+    display: none;
+  }
+  .burger-menu-bar {
+    height: 0.3rem;
+    width: 3.375rem;
+    background-color: white;
+    transition: 0.5s ease-in-out;
+    margin-right: 20px;
+  }
+  header:has(.burger-menu__checkbox:checked) .burger-menu-bar:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+  header:has(.burger-menu__checkbox:checked) .burger-menu-bar:nth-child(2) {
+    opacity: 0;
+    visibility: hidden;
+  }
+  header:has(.burger-menu__checkbox:checked) .burger-menu-bar:nth-child(3) {
+    transform: translateY(-14px) rotate(-45deg);
+  }
+  .burger-menu__checkbox:checked + nav {
+    margin-right: -10px;
+    opacity: 1;
+  }
+  nav {
+    position: absolute;
+    margin-top: -460px;
+    gap: 2px;
+    top: 525px;
+    margin-right: 1115px;
+    z-index: 1;
+    padding-right: 15px;
+    padding-left: 15px;
+    transition: 0.5s ease-in-out;
+    opacity: 1;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    color: #000;
+    background-color: #4070f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  ul {
+    display: flex;
+    list-style: none;
+    font-size: 17px;
+    font-weight: bolder;
+    gap: 25px;
+    font-family: "Ubuntu", sans-serif;
+    color: white;
+  }
+  .section1 {
+    font-family: "Ubuntu", sans-serif;
+    margin-left: 10px;
+    padding-bottom: 50px;
+  }
+  .section1-p {
+    font-family: "Ubuntu", sans-serif;
+    margin-left: 10px;
+    padding-bottom: 10px;
+  }
+  .section1-p .text-one {
+    font-size: 25px;
+    padding-bottom: 15px;
+  }
+  .section1-p .text-two {
+    font-size: 55px;
+    font-weight: 600;
+    padding-bottom: 15px;
+  }
+  .section1-p .text-third {
+    font-size: 40px;
+    color: #4070f4;
+    padding-bottom: 15px;
+  }
+  .section1-p .text-fourth {
+    font-size: 23px;
+    padding-bottom: 15px;
+  }
+  .section1 button {
+    font-size: 25px;
+    border: none;
+    color: white;
+    width: 130px;
+    background-color: #4070f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 8px;
+    transition: 0.1s ease-in-out;
+  }
+
+  .section2-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: auto;
+  }
+  .section2 img {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    margin-top: 70px;
+    border-radius: 15px;
+    margin-left: 50px;
+  }
+  .section2-p {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #0e2431;
+    font-family: "Ubuntu", sans-serif;
+    padding-top: 100px;
+  }
+  .text-third {
+    font-size: 16px;
+    color: #0e2431;
+    padding-bottom: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  .section2 button {
+    font-size: 25px;
+    border: none;
+    color: white;
+    width: 190px;
+    background-color: #4070f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    transition: 0.1s ease-in-out;
+    margin: auto;
+  }
+  .section2 button:hover {
+    background-color: white;
+    color: #4070f4;
+    border: 1px #4070f4 solid;
+  }
+  .section3-container {
+    margin: auto;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 100px;
+    padding-bottom: 70px;
+    text-align: center;
+  }
+  .section3-container .text-third {
+    display: flex;
+    gap: 10px;
+    margin-left: 40px;
+  }
+  .language {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    color: #4070f4;
+    row-gap: 50px;
+    font-family: "Ubuntu", sans-serif;
+  }
+  .perstage {
+    font-size: 50px;
+  }
+  .lang {
+    font-size: 24px;
+    padding-bottom: 25px;
+  }
+  .services .boxes {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: auto;
+    max-width: 300px;
+    gap: 20px;
+    padding-bottom: 50px;
+    margin-right: 55px;
+  }
+  .services .boxes .box {
+    width: 290px;
+    height: 180px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 30px 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
+    cursor: default;
+    transition: all 0.4s ease;
+    margin: auto;
+  }
+  footer {
+    font-size: 16px;
+    text-align: center;
+    font-weight: 400;
+  }
+}
+@media (max-width: 430px) and (min-width: 425px) {
+  .burger-menu {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 0.5rem;
+    margin-right: 50px;
+  }
+  header h1 {
+    display: none;
+  }
+  .burger-menu-bar {
+    height: 0.3rem;
+    width: 3.375rem;
+    background-color: white;
+    transition: 0.5s ease-in-out;
+    margin-right: 20px;
+  }
+  header:has(.burger-menu__checkbox:checked) .burger-menu-bar:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+  header:has(.burger-menu__checkbox:checked) .burger-menu-bar:nth-child(2) {
+    opacity: 0;
+    visibility: hidden;
+  }
+  header:has(.burger-menu__checkbox:checked) .burger-menu-bar:nth-child(3) {
+    transform: translateY(-14px) rotate(-45deg);
+  }
+  .burger-menu__checkbox:checked + nav {
+    margin-right: -10px;
+    opacity: 1;
+  }
+  nav {
+    position: absolute;
+    margin-top: -460px;
+    gap: 2px;
+    top: 525px;
+    margin-right: 1115px;
+    z-index: 1;
+    padding-right: 15px;
+    padding-left: 15px;
+    transition: 0.5s ease-in-out;
+    opacity: 1;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    color: #000;
+    background-color: #4070f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  ul {
+    display: flex;
+    list-style: none;
+    font-size: 17px;
+    font-weight: bolder;
+    gap: 25px;
+    font-family: "Ubuntu", sans-serif;
+    color: white;
+  }
+  .section1 {
+    font-family: "Ubuntu", sans-serif;
+    margin-left: 10px;
+    padding-bottom: 50px;
+  }
+  .section1-p {
+    font-family: "Ubuntu", sans-serif;
+    margin-left: 10px;
+    padding-bottom: 10px;
+  }
+  .section1-p .text-one {
+    font-size: 25px;
+    padding-bottom: 15px;
+  }
+  .section1-p .text-two {
+    font-size: 55px;
+    font-weight: 600;
+    padding-bottom: 15px;
+  }
+  .section1-p .text-third {
+    font-size: 40px;
+    color: #4070f4;
+    padding-bottom: 15px;
+  }
+  .section1-p .text-fourth {
+    font-size: 23px;
+    padding-bottom: 15px;
+  }
+  .section1 button {
+    font-size: 25px;
+    border: none;
+    color: white;
+    width: 130px;
+    background-color: #4070f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 8px;
+    transition: 0.1s ease-in-out;
+  }
+
+  .section2-container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: auto;
+  }
+  .section2 img {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    margin-top: 70px;
+    border-radius: 15px;
+    margin-left: 50px;
+  }
+  .section2-p {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #0e2431;
+    font-family: "Ubuntu", sans-serif;
+    padding-top: 100px;
+  }
+  .text-third {
+    font-size: 16px;
+    color: #0e2431;
+    padding-bottom: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  .section2 button {
+    font-size: 25px;
+    border: none;
+    color: white;
+    width: 190px;
+    background-color: #4070f4;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    transition: 0.1s ease-in-out;
+    margin: auto;
+  }
+  .section2 button:hover {
+    background-color: white;
+    color: #4070f4;
+    border: 1px #4070f4 solid;
+  }
+  .section3-container {
+    margin: auto;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 100px;
+    padding-bottom: 70px;
+    text-align: center;
+  }
+  .section3-container .text-third {
+    display: flex;
+    gap: 10px;
+    margin-left: 40px;
+  }
+  .language {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    color: #4070f4;
+    row-gap: 50px;
+    font-family: "Ubuntu", sans-serif;
+  }
+  .perstage {
+    font-size: 50px;
+  }
+  .lang {
+    font-size: 24px;
+    padding-bottom: 25px;
+  }
+  .services .boxes {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: auto;
+    max-width: 300px;
+    gap: 20px;
+    padding-bottom: 50px;
+    margin-right: 55px;
+  }
+  .services .boxes .box {
+    width: 290px;
+    height: 180px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 30px 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.12);
+    cursor: default;
+    transition: all 0.4s ease;
+    margin: auto;
+  }
+  footer {
+    font-size: 16px;
+    text-align: center;
+    font-weight: 400;
+  }
+}
